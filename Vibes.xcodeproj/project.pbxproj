@@ -6,14 +6,93 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9941361B2FDAA2BD006CBCD2 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9941361A2FDAA2BD006CBCD2 /* WidgetKit.framework */; };
+		9941361D2FDAA2BD006CBCD2 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9941361C2FDAA2BD006CBCD2 /* SwiftUI.framework */; };
+		9941362A2FDAA2BE006CBCD2 /* VibesWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 994136182FDAA2BD006CBCD2 /* VibesWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		994136282FDAA2BE006CBCD2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 994135FE2FDAA214006CBCD2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 994136172FDAA2BD006CBCD2;
+			remoteInfo = VibesWidgetExtension;
+		};
+		AA0000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 994135FE2FDAA214006CBCD2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 994136052FDAA214006CBCD2;
+			remoteInfo = Vibes;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9941362F2FDAA2BE006CBCD2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9941362A2FDAA2BE006CBCD2 /* VibesWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		994136062FDAA214006CBCD2 /* Vibes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Vibes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		994136182FDAA2BD006CBCD2 /* VibesWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VibesWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9941361A2FDAA2BD006CBCD2 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		9941361C2FDAA2BD006CBCD2 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		AA0000000000000000000002 /* VibesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VibesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		9941362B2FDAA2BE006CBCD2 /* Exceptions for "VibesWidget" folder in "VibesWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 994136172FDAA2BD006CBCD2 /* VibesWidgetExtension */;
+		};
+		994136B12FDAF41D006CBCD2 /* Exceptions for "Vibes" folder in "Vibes" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 994136052FDAA214006CBCD2 /* Vibes */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		994136082FDAA214006CBCD2 /* Vibes */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				994136B12FDAF41D006CBCD2 /* Exceptions for "Vibes" folder in "Vibes" target */,
+			);
 			path = Vibes;
+			sourceTree = "<group>";
+		};
+		9941361E2FDAA2BD006CBCD2 /* VibesWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				9941362B2FDAA2BE006CBCD2 /* Exceptions for "VibesWidget" folder in "VibesWidgetExtension" target */,
+			);
+			path = VibesWidget;
+			sourceTree = "<group>";
+		};
+		994136392FDAA890006CBCD2 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* VibesTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = VibesTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -26,13 +105,33 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		994136152FDAA2BD006CBCD2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9941361D2FDAA2BD006CBCD2 /* SwiftUI.framework in Frameworks */,
+				9941361B2FDAA2BD006CBCD2 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		994135FD2FDAA214006CBCD2 = {
 			isa = PBXGroup;
 			children = (
+				994136392FDAA890006CBCD2 /* Shared */,
 				994136082FDAA214006CBCD2 /* Vibes */,
+				9941361E2FDAA2BD006CBCD2 /* VibesWidget */,
+				AA0000000000000000000003 /* VibesTests */,
+				994136192FDAA2BD006CBCD2 /* Frameworks */,
 				994136072FDAA214006CBCD2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +140,19 @@
 			isa = PBXGroup;
 			children = (
 				994136062FDAA214006CBCD2 /* Vibes.app */,
+				994136182FDAA2BD006CBCD2 /* VibesWidgetExtension.appex */,
+				AA0000000000000000000002 /* VibesTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		994136192FDAA2BD006CBCD2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9941361A2FDAA2BD006CBCD2 /* WidgetKit.framework */,
+				9941361C2FDAA2BD006CBCD2 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,13 +165,16 @@
 				994136022FDAA214006CBCD2 /* Sources */,
 				994136032FDAA214006CBCD2 /* Frameworks */,
 				994136042FDAA214006CBCD2 /* Resources */,
+				9941362F2FDAA2BE006CBCD2 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				994136292FDAA2BE006CBCD2 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				994136082FDAA214006CBCD2 /* Vibes */,
+				994136392FDAA890006CBCD2 /* Shared */,
 			);
 			name = Vibes;
 			packageProductDependencies = (
@@ -69,6 +182,52 @@
 			productName = Vibes;
 			productReference = 994136062FDAA214006CBCD2 /* Vibes.app */;
 			productType = "com.apple.product-type.application";
+		};
+		994136172FDAA2BD006CBCD2 /* VibesWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9941362C2FDAA2BE006CBCD2 /* Build configuration list for PBXNativeTarget "VibesWidgetExtension" */;
+			buildPhases = (
+				994136142FDAA2BD006CBCD2 /* Sources */,
+				994136152FDAA2BD006CBCD2 /* Frameworks */,
+				994136162FDAA2BD006CBCD2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9941361E2FDAA2BD006CBCD2 /* VibesWidget */,
+				994136392FDAA890006CBCD2 /* Shared */,
+			);
+			name = VibesWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = VibesWidgetExtension;
+			productReference = 994136182FDAA2BD006CBCD2 /* VibesWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AA0000000000000000000007 /* VibesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000008 /* Build configuration list for PBXNativeTarget "VibesTests" */;
+			buildPhases = (
+				AA0000000000000000000005 /* Sources */,
+				AA0000000000000000000004 /* Frameworks */,
+				AA0000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000009 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000003 /* VibesTests */,
+			);
+			name = VibesTests;
+			packageProductDependencies = (
+			);
+			productName = VibesTests;
+			productReference = AA0000000000000000000002 /* VibesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -82,6 +241,13 @@
 				TargetAttributes = {
 					994136052FDAA214006CBCD2 = {
 						CreatedOnToolsVersion = 26.5;
+					};
+					994136172FDAA2BD006CBCD2 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					AA0000000000000000000007 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = 994136052FDAA214006CBCD2;
 					};
 				};
 			};
@@ -100,12 +266,28 @@
 			projectRoot = "";
 			targets = (
 				994136052FDAA214006CBCD2 /* Vibes */,
+				994136172FDAA2BD006CBCD2 /* VibesWidgetExtension */,
+				AA0000000000000000000007 /* VibesTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		994136042FDAA214006CBCD2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		994136162FDAA2BD006CBCD2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000006 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +304,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		994136142FDAA2BD006CBCD2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		994136292FDAA2BE006CBCD2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 994136172FDAA2BD006CBCD2 /* VibesWidgetExtension */;
+			targetProxy = 994136282FDAA2BE006CBCD2 /* PBXContainerItemProxy */;
+		};
+		AA0000000000000000000009 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 994136052FDAA214006CBCD2 /* Vibes */;
+			targetProxy = AA0000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		9941360F2FDAA214006CBCD2 /* Debug */ = {
@@ -178,7 +387,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -236,7 +445,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -251,16 +460,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Vibes/Vibes.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = QP8TVSF9J8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Vibes/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -283,16 +495,19 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Vibes/Vibes.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = QP8TVSF9J8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Vibes/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -307,6 +522,106 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9941362D2FDAA2BE006CBCD2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VibesWidget/VibesWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QP8TVSF9J8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VibesWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VibesWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hensh.Vibes.VibesWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9941362E2FDAA2BE006CBCD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VibesWidget/VibesWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QP8TVSF9J8;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VibesWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = VibesWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hensh.Vibes.VibesWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA000000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QP8TVSF9J8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hensh.VibesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vibes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vibes";
+			};
+			name = Debug;
+		};
+		AA000000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = QP8TVSF9J8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hensh.VibesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Vibes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Vibes";
 			};
 			name = Release;
 		};
@@ -327,6 +642,24 @@
 			buildConfigurations = (
 				994136122FDAA214006CBCD2 /* Debug */,
 				994136132FDAA214006CBCD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9941362C2FDAA2BE006CBCD2 /* Build configuration list for PBXNativeTarget "VibesWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9941362D2FDAA2BE006CBCD2 /* Debug */,
+				9941362E2FDAA2BE006CBCD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000008 /* Build configuration list for PBXNativeTarget "VibesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000000000000000000000A /* Debug */,
+				AA000000000000000000000B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

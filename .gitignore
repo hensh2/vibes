@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+
+# Build artifacts
+build/
+DerivedData/
+
+# Local tooling (not part of the submission)
+CLAUDE.md
+.claude/
